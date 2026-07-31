@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geotwin-agent"
+version = "1.0.0"
+description = "Grounded vision-language reasoning over a 3D urban digital twin"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pillow>=10.0",
+  "pydeck>=0.9",
+  "pyyaml>=6.0",
+  "requests>=2.31",
+  "streamlit>=1.39"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+geotwin = "geotwin_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["geotwin_agent*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

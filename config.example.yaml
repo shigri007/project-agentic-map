@@ -1,0 +1,44 @@
+project_name: GeoTwin-Agent
+active_region: islamabad_pilot
+regions:
+  islamabad_pilot:
+    label: Islamabad pilot -- F-6 / F-7 / F-8 / Blue Area
+    bbox: [33.68, 72.97, 33.74, 73.09]
+    center: [33.71, 73.045]
+  islamabad_extended:
+    label: Islamabad extended -- F-5..F-11, G-sectors, Blue Area
+    bbox: [33.655, 72.93, 33.755, 73.11]
+    center: [33.705, 73.02]
+gazetteer:
+  F-6 Markaz (Super Market): [33.722, 73.074]
+  F-7 Markaz (Jinnah Super): [33.718, 73.053]
+  F-8 Markaz: [33.705, 72.995]
+  F-10 Markaz: [33.693, 72.955]
+  Blue Area (Jinnah Avenue): [33.716, 73.064]
+  Faisal Mosque: [33.7295, 73.0372]
+  PIMS Hospital: [33.706, 73.053]
+  Centaurus Mall: [33.708, 73.05]
+cache_dir: cache
+log_dir: logs
+florence_model_path: /absolute/path/to/local/florence/checkpoint
+florence_allow_download: false
+llm_model_path: ""
+device: cuda:0
+allow_cpu_fallback: false
+overpass_endpoints:
+  - https://overpass-api.de/api/interpreter
+  - https://overpass.kumi.systems/api/interpreter
+  - https://overpass.private.coffee/api/interpreter
+overpass_timeout_s: 240
+overpass_retries: 3
+cache_ttl_days: 30
+level_height_m: 3.0
+roof_level_height_m: 2.0
+fallback_height_m: 6.0
+min_height_m: 2.0
+max_plausible_height_m: 200.0
+max_buildings_render: 25000
+max_roads_render: 20000
+default_pitch: 50.0
+default_bearing: 0.0
+default_zoom: 13.5
